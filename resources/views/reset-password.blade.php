@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -78,8 +78,9 @@
             margin-bottom: 1rem;
         }
     </style>
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}">
 </head>
-<body>
+<body class="page-reset">
 
     <div class="container">
         <div class="kalimat">

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -99,8 +99,9 @@
     }, 3000);
   }
 </script>
+<link rel="stylesheet" href="{{ asset('css/site.css') }}">
 </head>
-<body>
+<body class="page-payment">
   <div class="container">
     <div class="header">
       <a href="#">&#x2190; Kembali</a>

@@ -1,9 +1,3 @@
-<style>
-    .footer{
-        margin-top: 80px;
-    }
-</style>
-
-<div class="footer">
-    <img src="img/Footer.png" alt="Footer Image">
-</div>
+<footer class="footer">
+    <img src="{{ asset('img/Footer.png') }}" alt="Museum Cakraningrat, Bangkalan" loading="lazy">
+</footer>

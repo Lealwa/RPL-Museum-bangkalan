@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap">
   <title>Museum Cakraningrat</title>
@@ -11,20 +12,18 @@
         color:inherit;
     }
   </style>
+  <link rel="stylesheet" href="{{ asset('css/site.css') }}">
 </head>
-<body>
+<body class="page-tickets">
 
 <div class="container">
 @include('partials.navbar')
 </div>
-<br><br>
 <div class="div1">
     <h1 class="hhh">TIKET MUSEUM CAKRANINGRAT</h1>
     <p class="ggg">Jalan Soekarno Hatta 35, Kecamatan Bangkalan, Jawa Timur 69116, Indonesia<br>Buka : Senin - Jum'at | 08.00 - 15.00</p>
-    <br>
     <p class="aaa">Berikut Adalah 2 Cara Pemesanan Tiket :</p>
 </div>
-<br><br><br>
 <div class="container2">
     <!-- Kotak bawah kiri -->
     <div class="box">
@@ -38,7 +37,6 @@
         <p class="aaa">2. Pesan Secara Online</p>
         <p>Anda juga bisa memesannya secara online untuk menghindari antri, mempermudah dan efisien dengan biaya yang sama yakni sebesar Rp 3.000. Untuk pemesanan bisa klik di bawah ini !</p>
     </div>
-    <br><br><br><br><br><br><br><br>  
 </div>
 <hr class="garis">
 <!-- Kotak di bawah memanjang ke samping -->

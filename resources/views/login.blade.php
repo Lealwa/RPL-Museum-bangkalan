@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -121,8 +121,9 @@
             color: #fff;
         }
     </style>
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}">
 </head>
-<body>
+<body class="page-login">
     @include('partials.navbar')
     <div class="container">
         <div class="kalimat">
@@ -145,7 +146,18 @@
                 <hr>
                 <div class="input-wrapper">
                     <input type="password" name="password" id="pass" placeholder="Password">
-                    <span class="toggle-password" onclick="togglePasswordVisibility()">👁️</span>
+                    <button class="toggle-password" type="button" aria-label="Tampilkan password" aria-controls="pass" aria-pressed="false" onclick="togglePasswordVisibility()">
+                        <svg class="icon-eye" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M2.5 12s3.4-6 9.5-6 9.5 6 9.5 6-3.4 6-9.5 6-9.5-6-9.5-6Z"></path>
+                            <circle cx="12" cy="12" r="2.7"></circle>
+                        </svg>
+                        <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m3 3 18 18"></path>
+                            <path d="M10.6 6.2A10.7 10.7 0 0 1 12 6c6.1 0 9.5 6 9.5 6a16.7 16.7 0 0 1-3.1 3.7"></path>
+                            <path d="M6.2 6.3C3.8 7.9 2.5 12 2.5 12s3.4 6 9.5 6c1.2 0 2.3-.3 3.3-.7"></path>
+                            <path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"></path>
+                        </svg>
+                    </button>
                     @if ($errors->has('password'))
                         <p class="error">* {{ $errors->first('password') }}</p>
                     @endif
@@ -170,14 +182,13 @@
     <script>
         function togglePasswordVisibility() {
             const passwordField = document.getElementById('pass');
-            const toggleIcon = document.querySelector('.toggle-password');
-            if (passwordField.type === 'password') {
-                passwordField.type = 'text';
-                toggleIcon.textContent = '🙈'; // change icon to hide
-            } else {
-                passwordField.type = 'password';
-                toggleIcon.textContent = '👁️'; // change icon to show
-            }
+            const toggleButton = document.querySelector('.toggle-password');
+            const showPassword = passwordField.type === 'password';
+
+            passwordField.type = showPassword ? 'text' : 'password';
+            toggleButton.setAttribute('aria-pressed', String(showPassword));
+            toggleButton.setAttribute('aria-label', showPassword ? 'Sembunyikan password' : 'Tampilkan password');
+            toggleButton.classList.toggle('is-visible', showPassword);
         }
     </script>
 </body>

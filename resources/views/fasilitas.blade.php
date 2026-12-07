@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Map Display</title>
+    <title>Fasilitas | Museum Cakraningrat</title>
     <style>
         /* Gaya utama untuk kontainer dan teks */
         body {
@@ -63,8 +63,9 @@
             box-shadow: 0 0 5px rgba(0,0,0,0.1);
         }
     </style>
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}">
 </head>
-<body>
+<body class="page-facilities">
   <div class="container1">
   @include('partials.navbar')
   </div>
